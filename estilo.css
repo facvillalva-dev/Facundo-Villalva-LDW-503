@@ -1,4 +1,4 @@
-* {
+- {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -8,6 +8,7 @@ body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
     background-color: #000;
+    color: aliceblue;
 }
 
 header {
@@ -34,7 +35,8 @@ header {
 .menu-navegacion a {
     text-decoration: none;
     padding: 8px 16px;
-    border: 1px solid #000;
+    border: 1px solid aliceblue;
+    color: aliceblue;
     border-radius: 4px;
 }
 
@@ -52,13 +54,13 @@ section {
     width: 100%;
     padding: 25px;
     border-radius: 8px;
-    border: 1px solid #000;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #333; /* Borde gris oscuro visible */
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.1); /* Sombra clara sutil */
 }
 
 section h2 {
     margin-bottom: 15px;
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid #333;
     padding-bottom: 5px;
 }
 
@@ -74,8 +76,8 @@ section h2 {
     min-width: 200px;
     padding: 15px;
     border-radius: 5px;
-    border: 1px solid #000;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border: 1px solid #333;
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.05);
 }
 
 .tarjeta-arma h3 {
@@ -95,5 +97,5 @@ footer {
     align-items: center;
     padding: 20px;
     margin-top: 40px;
-    border-top: 1px solid #000;
+    border-top: 1px solid #333;
 }
